@@ -18,6 +18,7 @@ export const isFF = UA && UA.match(/firefox\/(\d+)/)
 export const nativeWatch = {}.watch
 
 export let supportsPassive = false
+console.log('hello vue')
 if (inBrowser) {
   try {
     const opts = {}
